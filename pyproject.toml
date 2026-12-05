@@ -11,25 +11,25 @@ license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
-    "alembic==1.20.0",
-    "cryptography==50.0.2",
-    "fastapi==0.143.3",
-    "pydantic==2.14.1",
-    "pydantic-settings==2.16.0",
-    "SQLAlchemy==2.1.5",
-    "uvicorn==0.54.0",
+    "alembic==1.20.1",
+    "cryptography==51.0.0",
+    "fastapi==0.165.0",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.3",
+    "SQLAlchemy==2.1.9",
+    "uvicorn==0.55.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "httpx==0.28.1",
-    "pytest==9.1.1",
-    "ruff==0.17.1",
+    "httpx==0.29.0",
+    "pytest==9.2.0",
+    "ruff==0.17.6",
 ]
 # PostgreSQL integration target (matches the Dockerfile pin). Install with
 # `pip install -e ".[postgres]"` (or ".[dev,postgres]" for the full suite).
 postgres = [
-    "psycopg[binary]==3.2.13",
+    "psycopg[binary]==3.3.9",
 ]
 
 [tool.setuptools]
